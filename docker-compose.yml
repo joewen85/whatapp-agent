@@ -1,0 +1,22 @@
+services:
+  whatapp-agent:
+    build: .
+    env_file:
+      - .env
+    environment:
+      WHATSAPP_WEBJS_CHROME_PATH: /usr/bin/chromium
+      WHATSAPP_WEBJS_NO_SANDBOX: "true"
+    ports:
+      - "${PORT:-3000}:${PORT:-3000}"
+    volumes:
+      - whatapp-agent-data:/app/data
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://127.0.0.1:' + (process.env.PORT || 3000) + '/health').then(r => { if (!r.ok) process.exit(1) }).catch(() => process.exit(1))"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 10s
+
+volumes:
+  whatapp-agent-data:

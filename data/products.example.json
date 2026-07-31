@@ -1,0 +1,41 @@
+[
+  {
+    "id": "demo-solar-inverter-5kw",
+    "sku": "DEMO-INV-5KW",
+    "name": "Demo 5kW Solar Inverter",
+    "description": "Demo hybrid solar inverter for residential energy storage. Replace this record with your real product data before production.",
+    "category": "solar-inverter",
+    "priceCents": 599900,
+    "currency": "CNY",
+    "imageUrl": "https://placehold.co/1200x800/png?text=Demo+5kW+Solar+Inverter",
+    "productUrl": "https://example.com/products/demo-solar-inverter-5kw",
+    "tags": ["solar", "inverter", "5kw", "residential", "储能", "逆变器"],
+    "active": true
+  },
+  {
+    "id": "demo-portable-power-2kwh",
+    "sku": "DEMO-PPS-2KWH",
+    "name": "Demo 2kWh Portable Power Station",
+    "description": "Demo portable power station for camping and emergency backup. Replace this record with your real product data before production.",
+    "category": "portable-power",
+    "priceCents": 429900,
+    "currency": "CNY",
+    "imageUrl": "https://placehold.co/1200x800/png?text=Demo+2kWh+Power+Station",
+    "productUrl": "https://example.com/products/demo-portable-power-2kwh",
+    "tags": ["portable", "battery", "camping", "backup", "户外电源", "应急"],
+    "active": true
+  },
+  {
+    "id": "demo-lifepo4-battery-10kwh",
+    "sku": "DEMO-BAT-10KWH",
+    "name": "Demo 10kWh LiFePO4 Battery",
+    "description": "Demo wall-mounted LiFePO4 home battery. Replace this record with your real product data before production.",
+    "category": "battery",
+    "priceCents": 1299900,
+    "currency": "CNY",
+    "imageUrl": "https://placehold.co/1200x800/png?text=Demo+10kWh+LiFePO4+Battery",
+    "productUrl": "https://example.com/products/demo-lifepo4-battery-10kwh",
+    "tags": ["lifepo4", "battery", "10kwh", "home", "磷酸铁锂", "电池"],
+    "active": true
+  }
+]

@@ -1,0 +1,8 @@
+node_modules
+dist
+coverage
+.env
+.git
+data/*.sqlite*
+data/whatsapp-webjs/
+*.log

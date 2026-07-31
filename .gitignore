@@ -1,0 +1,17 @@
+node_modules/
+dist/
+coverage/
+.env
+data/*.sqlite
+data/*.sqlite-shm
+data/*.sqlite-wal
+*.log
+.DS_Store
+.vscode
+.claude/
+.learnings/
+AGENTS.md
+CLAUDE.md
+PLAN.md
+PLAN*.md
+*PLAN.md
